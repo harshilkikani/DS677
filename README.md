@@ -14,7 +14,9 @@ A small, reproducible starter to ask **page-cited questions over long PDFs** usi
 Use any OpenAI-compatible host that serves MiniMax-M1-80k (e.g., Novita).
 
 - **Base URL (Novita):** `https://api.novita.ai/v3/openai`  
+
 - **Model name:** `minimaxai/minimax-m1-80k`  
+
 - **API key:** create in your provider dashboard.
 
 ### B. Clone & install
@@ -28,7 +30,9 @@ pip install -r requirements.txt
 ## 2) After installing, create a .env file in the project root:
 
 OAI_BASE_URL=https://api.novita.ai/v3/openai
+
 OAI_API_KEY=sk-...................
+
 OAI_MODEL=minimaxai/minimax-m1-80k
 
 ## 3) Place a PDF in the project root (e.g., kpoppaper.pdf) and run:
