@@ -1,0 +1,9 @@
+{"id": "g1", "question": "If a book costs $12 and a pen costs $1.50, what is the total for 3 books and 4 pens? Return just the number.", "answer": "42"}
+
+{"id": "g2", "question": "A tank holds 120 liters. It is 35% full. How many liters is that? Return just the number.", "answer": "42"}
+
+{"id": "g3", "question": "Reverse this string: 'stressed'. Return just the reversed string.", "answer": "desserts"}
+
+{"id": "g4", "question": "Compute 18 * 7. Return just the number.", "answer": "126"}
+
+{"id": "g5", "question": "Is 97 a prime number? Answer 'yes' or 'no'.", "answer": "yes"}
